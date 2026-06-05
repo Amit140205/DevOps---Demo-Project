@@ -36,7 +36,7 @@ app.listen(port, ()=>{
 
 
 process.on("SIGINT", async ()=>{
-    console.log('Changed to - Shutting down gracefully...');
+    console.log('Changed again to - Shutting down gracefully...');
     await mongoose.connection.close();
     process.exit(0);
 })
